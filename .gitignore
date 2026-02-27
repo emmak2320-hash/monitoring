@@ -1,0 +1,17 @@
+
+---
+
+### 📂 .gitignore
+```gitignore
+# Ignore compiled files
+*.exe
+*.out
+*.o
+
+# Ignore text data files
+appliances.txt
+billing_summary.txt
+
+# Ignore system files
+.DS_Store
+Thumbs.db
